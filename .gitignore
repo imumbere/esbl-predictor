@@ -1,0 +1,12 @@
+# Python environment files
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Model & Data checkpoints (Optional - only if you have huge temporary files)
+# .ipynb_checkpoints/
+
+# OS specific files
+.DS_Store
+Thumbs.db
